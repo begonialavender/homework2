@@ -1,0 +1,928 @@
+{
+  "source": "douban.com",
+  "crawled_at": "2026-12-11 02:25:29",
+  "cleaned_at": "2026-12-11 02:31:38",
+  "count": 30,
+  "duplicates_removed": 0,
+  "skipped": [],
+  "items": [
+    {
+      "douban_id": "37215318",
+      "title": "黑球 La bola negra",
+      "year": 2026,
+      "director": "哈维尔·安布罗希 / 哈维尔·卡尔沃",
+      "summary": "《黑球 La bola negra》（2026）由哈维尔·安布罗希 / 哈维尔·卡尔沃执导，是一部剧情、历史类型的影片。",
+      "genres": [
+        "剧情",
+        "历史"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936994837.jpg",
+      "region": "西班牙",
+      "duration": "160分钟",
+      "actors": [
+        "吉塔里卡·德拉富恩特",
+        "米格尔·贝尔纳尔德阿尤",
+        "米洛·基菲斯",
+        "卡洛斯·冈萨雷斯",
+        "佩内洛普·克鲁兹",
+        "纳塔利娅·德·莫利纳",
+        "安东尼奥·德·拉·托雷",
+        "格伦·克洛斯",
+        "洛拉·杜埃尼亚斯",
+        "胡里奥·托雷斯"
+      ],
+      "douban_rate": 8.7,
+      "douban_rating_count": 0,
+      "short_comment": "表现被男人性取向伤害的女性角色怎么就是黑点了？不表现就不存在了吗？这是一种什么维度上的创作审查制度？",
+      "url": "https://movie.douban.com/subject/37215318/"
+    },
+    {
+      "douban_id": "37305697",
+      "title": "蚊子杯：最后一役 The Mosquito Bowl",
+      "year": 2026,
+      "director": "彼得·博格",
+      "summary": "二战太平洋战场间隙，两支海军陆战队球队在瓜达尔卡纳尔岛举行了一场橄榄球赛。比赛之后，许多年轻士兵被派往更残酷的前线。",
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
+      "region": "美国",
+      "duration": "127分钟",
+      "actors": [
+        "尼古拉斯·加利齐纳",
+        "比尔·斯卡斯加德",
+        "雷·尼科尔森",
+        "汤姆·弗朗西斯",
+        "彼得·博格",
+        "史蒂文·麦考马克",
+        "史泰西·克劳森",
+        "艾拉·纽顿",
+        "萝拉·邦德",
+        "布罗迪·亨森"
+      ],
+      "douban_rate": 7.3,
+      "douban_rating_count": 0,
+      "short_comment": "比起《血战钢锯岭》，这部的视角更好得还原了冲绳战役的残酷。原本觉得几位欧洲红人装美国人会很出戏，结果一上战场一时间根本分不清谁是谁…橄榄球mvp竟然是我们大普渡的！",
+      "url": "https://movie.douban.com/subject/37305697/"
+    },
+    {
+      "douban_id": "36618556",
+      "title": "编个丈夫 Wicker",
+      "year": 2026,
+      "director": "埃莉诺·威尔逊 / 亚历克斯·休斯顿·费希尔",
+      "summary": "《编个丈夫 Wicker》（2026）由埃莉诺·威尔逊 / 亚历克斯·休斯顿·费希尔执导，是一部剧情、爱情、奇幻类型的影片。",
+      "genres": [
+        "剧情",
+        "爱情",
+        "奇幻"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937802985.jpg",
+      "region": "美国",
+      "duration": "103分钟(中国大陆)",
+      "actors": [
+        "奥利维娅·科尔曼",
+        "亚历山大·斯卡斯加德",
+        "伊丽莎白·德比齐",
+        "彼特·丁拉基",
+        "埃拉·布鲁科莱里",
+        "理查德·E·格兰特",
+        "纳巴汉·里兹旺",
+        "基尔·史密斯·拜诺",
+        "古斯塔夫·林德",
+        "玛里·休"
+      ],
+      "douban_rate": 7.4,
+      "douban_rating_count": 0,
+      "short_comment": "很妙。被人看不起的大龄单身女定制了一个完美老公，幸福日子过了没几天就被嫉妒的人投来流言蜚语。这个电影最厉害的是宣发期莫名其妙跟宜家联动上了，预告片一放出来人们纷纷晒出自己的柳编家具。",
+      "url": "https://movie.douban.com/subject/36618556/"
+    },
+    {
+      "douban_id": "37116446",
+      "title": "给阿嬷的情书",
+      "year": 2026,
+      "director": "蓝鸿春",
+      "summary": "《给阿嬷的情书》（2026）由蓝鸿春执导，是一部剧情、家庭类型的影片。",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931851430.jpg",
+      "region": "中国大陆",
+      "duration": "118分钟",
+      "actors": [
+        "李思潼",
+        "王彦桐",
+        "吴少卿",
+        "郑润奇",
+        "王晓慧",
+        "赵曙光",
+        "李德如",
+        "李树浩",
+        "乌萨·萨梅坎姆",
+        "方培松"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "如果女性主义的发展是让我们有武器去抨击和贬低被时代背景钳制的女性，那只能说中国的女性主义发展得很失败。每个时代都有自己追求的可贵品质，那个时代或许是忠诚，这个时代或许是自由，这都是时代所赋予我们各自的局限性，追求本身并无高贵之分。希望评论区满口厌女标签的人，懂得什么才是真正的尊重女性和支持女性主义。\n最后，敬那个已逝去的年代，敬我们的来时路，敬散落在世界但仍心系祖国的华人。",
+      "url": "https://movie.douban.com/subject/37116446/"
+    },
+    {
+      "douban_id": "37383586",
+      "title": "童话继姐妹 Steps",
+      "year": 2026,
+      "director": "约翰·瑞帕 / 祖小云",
+      "summary": "以灰姑娘的继姐妹为主角的动画童话，从另一个视角重新讲述舞会、水晶鞋与“从此幸福生活”的故事。",
+      "genres": [
+        "喜剧",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937894667.jpg",
+      "region": "美国",
+      "duration": "102分钟",
+      "actors": [
+        "黄阿丽",
+        "阿曼达·塞弗里德",
+        "丹尼尔·雷德克里夫",
+        "彼特·丁拉基",
+        "贝特·米德勒",
+        "许玮伦",
+        "扬·马齐诺",
+        "妮基·格拉瑟",
+        "格文多林·叶",
+        "马特·洛"
+      ],
+      "douban_rate": 7.7,
+      "douban_rating_count": 0,
+      "short_comment": "主角这种硬妹type我很喜欢，全员异性恋但每个角色都挺讨喜的，最难绷也最有爱的是反派和保镖的关系…结尾包汉堡的时候一对给给npc共舞",
+      "url": "https://movie.douban.com/subject/37383586/"
+    },
+    {
+      "douban_id": "37824195",
+      "title": "疯了！我女友是女性主义者 僕の狂ったフェミ彼女",
+      "year": 2026,
+      "director": "小林启一",
+      "summary": "《疯了！我女友是女性主义者 僕の狂ったフェミ彼女》（2026）由小林启一执导，是一部剧情类型的影片。",
+      "genres": [
+        "剧情"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937986758.jpg",
+      "region": "日本",
+      "duration": "97分钟",
+      "actors": [
+        "永野芽郁",
+        "木户大圣",
+        "户塚纯贵",
+        "野波麻帆",
+        "田中壮太郎",
+        "今野浩喜",
+        "比嘉爱未",
+        "麻生祐未"
+      ],
+      "douban_rate": 6.9,
+      "douban_rating_count": 0,
+      "short_comment": "虽然纯喊口号，但喊了总比不喊强，总有人会第一次知道这些",
+      "url": "https://movie.douban.com/subject/37824195/"
+    },
+    {
+      "douban_id": "36877090",
+      "title": "海豹小子 Way of the Warrior Kid",
+      "year": 2026,
+      "director": "约瑟夫·麦克金提·尼彻",
+      "summary": "被同学欺负的男孩在暑假跟随海豹突击队员舅舅训练。严格的体能和纪律训练，让他逐渐学会自律、勇气与担当。",
+      "genres": [
+        "喜剧",
+        "动作"
+      ],
+      "cover_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936986471.jpg",
+      "region": "美国",
+      "duration": "106分钟",
+      "actors": [
+        "克里斯·帕拉特",
+        "裘德·希尔",
+        "琳达·卡德里尼",
+        "莫尼布·阿卜哈特",
+        "卡桑德拉·贝坦科尔特",
+        "列维·麦康纳",
+        "帕克·扬",
+        "瑞秋·阿什利·约翰逊",
+        "乔希·斯通",
+        "蔡斯·拉姆齐"
+      ],
+      "douban_rate": 6.7,
+      "douban_rating_count": 0,
+      "short_comment": "男孩挺可爱的，情感过度有点生硬，立意是不错的，没有把校园霸凌诠释成简单的暴力和复仇，施害者也是被害者。比较脱离现实的部份是，现实中有这样的uncle jake有些梦幻或者说极少，而且被霸凌的对象一般也不会是男主这种中产家庭，而是穷人家孩子。",
+      "url": "https://movie.douban.com/subject/36877090/"
+    },
+    {
+      "douban_id": "37154591",
+      "title": "泥面人 Clayface",
+      "year": 2026,
+      "director": "詹姆斯·瓦特金斯",
+      "summary": "《泥面人 Clayface》（2026）由詹姆斯·瓦特金斯执导，是一部科幻、犯罪、惊悚、恐怖类型的影片。",
+      "genres": [
+        "科幻",
+        "犯罪",
+        "惊悚",
+        "恐怖"
+      ],
+      "cover_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg",
+      "region": "美国",
+      "duration": "107分钟(中国大陆)",
+      "actors": [
+        "汤姆·里斯·哈里斯",
+        "娜奥米·阿基",
+        "大卫·丹席克",
+        "麦克思·明格拉",
+        "埃迪·马森",
+        "南希·卡罗尔",
+        "威尔·柯班",
+        "乔舒亚·詹姆斯",
+        "克里·约翰逊",
+        "乔安娜·里贝罗"
+      ],
+      "douban_rate": 7.6,
+      "douban_rating_count": 0,
+      "short_comment": "看过最浪漫的body horror，爱恨到极致时骨血拆塑肉身相融的渴望竟可以被如此精准地具像化。以及Tom Harries单看脸一般，但电影动态帅得吓人，在歌舞厅人潮中心挥手时简直呼风唤雨，恍若鬼神……",
+      "url": "https://movie.douban.com/subject/37154591/"
+    },
+    {
+      "douban_id": "37168181",
+      "title": "峡湾 Fjord",
+      "year": 2026,
+      "director": "克里斯蒂安·蒙吉",
+      "summary": "《峡湾 Fjord》（2026）由克里斯蒂安·蒙吉执导，是一部剧情、惊悚类型的影片。",
+      "genres": [
+        "剧情",
+        "惊悚"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935830446.jpg",
+      "region": "罗马尼亚",
+      "duration": "146分钟",
+      "actors": [
+        "塞巴斯蒂安·斯坦",
+        "雷娜特·赖因斯夫",
+        "丽莎·卡勒希德",
+        "艾伦·多丽特·彼得森",
+        "丽莎·洛文·孔斯利",
+        "亨里克·伦德·奥尔森",
+        "瓦妮莎·塞班",
+        "克里斯蒂安·鲁贝克",
+        "马库斯·斯卡斯·通塞斯",
+        "欧文德·温斯塔德·克斯鲁德"
+      ],
+      "douban_rate": 8.0,
+      "douban_rating_count": 0,
+      "short_comment": "只能说你永远可以信任蒙吉。罗马尼亚移民家庭来到挪威小村庄定居，在这场博弈中，基督教家庭传统、移民与本土的不兼容、北欧福利体系下的文化傲慢，在辩论中一一释出，直指一个割裂而各自固守的社会现实，每个环节都有一体两面，在它们交织的过程中，矛盾便不可调和。这里的人们对雪崩习以为常，壮丽的峡湾与雪山，永远冷峻地伫立在那儿。人们遵循着内心最高标准的道德行事，却产出了满满恶意和无情审判。而蒙吉最牛逼的是，永远能",
+      "url": "https://movie.douban.com/subject/37168181/"
+    },
+    {
+      "douban_id": "36847425",
+      "title": "可能的爱 가능한 사랑",
+      "year": 2026,
+      "director": "李沧东",
+      "summary": "《可能的爱 가능한 사랑》（2026）由李沧东执导，是一部剧情、爱情类型的影片。",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg",
+      "region": "韩国",
+      "duration": "164分钟",
+      "actors": [
+        "全度妍",
+        "薛景求",
+        "赵寅成",
+        "赵汝贞",
+        "郑燮",
+        "曺柔理",
+        "崔珉",
+        "姜昌权",
+        "全云重",
+        "李柱焕"
+      ],
+      "douban_rate": 8.6,
+      "douban_rating_count": 0,
+      "short_comment": "有钱却要做发表去争取独立电影的资金，爱讲故事的人在袒露自己时第一时间关掉了摄像机，聚焦于劳动者但可以完全忽视穿梭在工作场景里的外籍面孔，感知到对方的痛苦但视线依旧飘向监视器里的画面，所谓自由的海岸也难逃镜头的监视，哨子吹得再响也不会有人再回头，我们看到的究竟是同一个月亮吗？",
+      "url": "https://movie.douban.com/subject/36847425/"
+    },
+    {
+      "douban_id": "36790546",
+      "title": "神之乐团 신의악단",
+      "year": 2025,
+      "director": "金惠荣",
+      "summary": "《神之乐团 신의악단》（2025）由金惠荣执导，是一部剧情、喜剧、音乐类型的影片。",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "音乐"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936633936.jpg",
+      "region": "韩国",
+      "duration": "110分钟",
+      "actors": [
+        "朴施厚",
+        "郑镇云",
+        "尹娴雅",
+        "徐东元",
+        "韩政源",
+        "太恒浩",
+        "尹宰文",
+        "文京敏",
+        "姜承莞",
+        "崔顺子"
+      ],
+      "douban_rate": 6.1,
+      "douban_rating_count": 0,
+      "short_comment": "演出不能停 我们天上见",
+      "url": "https://movie.douban.com/subject/36790546/"
+    },
+    {
+      "douban_id": "25662329",
+      "title": "疯狂动物城 Zootopia",
+      "year": 2016,
+      "director": "拜伦·霍华德 / 瑞奇·摩尔 / 杰拉德·布什",
+      "summary": "兔子朱迪成为动物城首位兔子警官，与狐狸尼克联手调查失踪案。案件背后，是这座城市长期被忽视的偏见与阴谋。",
+      "genres": [
+        "喜剧",
+        "动画",
+        "冒险"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2924128964.jpg",
+      "region": "美国",
+      "duration": "109分钟(中国大陆)",
+      "actors": [
+        "金妮弗·古德温",
+        "杰森·贝特曼",
+        "伊德瑞斯·艾尔巴",
+        "珍妮·斯蕾特",
+        "内特·托伦斯",
+        "邦妮·亨特",
+        "唐·雷克",
+        "汤米·钟",
+        "J·K·西蒙斯",
+        "奥克塔维亚·斯宾瑟"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "看过了这一部，我好像能够更坚定地说我会当迪士尼一辈子的粉丝。迪士尼给我们营造的乌托邦就是这样，永远善良勇敢，永远出乎意料。",
+      "url": "https://movie.douban.com/subject/25662329/"
+    },
+    {
+      "douban_id": "1889243",
+      "title": "星际穿越 Interstellar",
+      "year": 2014,
+      "director": "克里斯托弗·诺兰",
+      "summary": "地球环境濒临崩溃，前宇航员库珀穿越虫洞，为人类寻找新的家园。在时间膨胀与亲情牵挂之间，他必须作出艰难取舍。",
+      "genres": [
+        "剧情",
+        "科幻",
+        "冒险"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2614988097.jpg",
+      "region": "美国",
+      "duration": "169分钟",
+      "actors": [
+        "马修·麦康纳",
+        "安妮·海瑟薇",
+        "杰西卡·查斯坦",
+        "麦肯吉·弗依",
+        "卡西·阿弗莱克",
+        "迈克尔·凯恩",
+        "马特·达蒙",
+        "提莫西·查拉梅",
+        "艾伦·伯斯汀",
+        "约翰·利思戈"
+      ],
+      "douban_rate": 9.4,
+      "douban_rating_count": 0,
+      "short_comment": "时间可以伸缩和折叠，唯独不能倒退。你的鹤发或许是我的童颜，而我一次呼吸能抵过你此生的岁月。",
+      "url": "https://movie.douban.com/subject/1889243/"
+    },
+    {
+      "douban_id": "6786002",
+      "title": "触不可及 Intouchables",
+      "year": 2011,
+      "director": "奥利维埃·纳卡什 / 埃里克·托莱达诺",
+      "summary": "瘫痪的富豪菲利普与刚出狱的青年德里斯成为雇主与护工。两个来自不同世界的人，在相处中彼此救赎。",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1454261925.jpg",
+      "region": "法国",
+      "duration": "112分钟",
+      "actors": [
+        "弗朗索瓦·克鲁塞",
+        "奥玛·希",
+        "安娜·勒尼",
+        "奥德雷·弗勒罗",
+        "约瑟芬娜·德·摩",
+        "克洛蒂尔德·莫莱特",
+        "阿尔芭·贝露琪",
+        "萨丽马特·卡马特",
+        "格雷戈瓦·奥斯特曼",
+        "多米尼克·达吉尔"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "对残障人士最大的尊重，就是不要把他们当做残障人士。尊重比爱和同情心更高等级",
+      "url": "https://movie.douban.com/subject/6786002/"
+    },
+    {
+      "douban_id": "3541415",
+      "title": "盗梦空间 Inception",
+      "year": 2010,
+      "director": "克里斯托弗·诺兰",
+      "summary": "造梦师柯布带领团队潜入他人梦境植入想法。任务层层深入，他不得不直面自己对亡妻的愧疚，以及现实与梦境之间的边界。",
+      "genres": [
+        "剧情",
+        "科幻",
+        "悬疑",
+        "冒险"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p513344864.jpg",
+      "region": "美国",
+      "duration": "148分钟",
+      "actors": [
+        "莱昂纳多·迪卡普里奥",
+        "约瑟夫·高登-莱维特",
+        "艾利奥特·佩吉",
+        "汤姆·哈迪",
+        "渡边谦",
+        "迪利普·劳",
+        "基里安·墨菲",
+        "汤姆·贝伦杰",
+        "玛丽昂·歌迪亚",
+        "皮特·波斯尔思韦特"
+      ],
+      "douban_rate": 9.4,
+      "douban_rating_count": 0,
+      "short_comment": "大概广电局也不知道该从哪里剪",
+      "url": "https://movie.douban.com/subject/3541415/"
+    },
+    {
+      "douban_id": "3011091",
+      "title": "忠犬八公的故事 Hachi: A Dog's Tale",
+      "year": 2009,
+      "director": "拉斯·霍尔斯道姆",
+      "summary": "大学教授收养了秋田犬八公。主人去世后，八公仍每天到车站守候，多年如一日，成为忠诚与陪伴的象征。",
+      "genres": [
+        "剧情"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2587099240.jpg",
+      "region": "美国",
+      "duration": "93分钟",
+      "actors": [
+        "理查·基尔",
+        "莎拉·罗默尔",
+        "琼·艾伦",
+        "罗比·萨布莱特",
+        "艾瑞克·阿瓦利",
+        "田川洋行",
+        "杰森·亚历山大",
+        "罗伯特·卡普荣",
+        "达文尼亚·麦克法登",
+        "贝茨·怀尔德"
+      ],
+      "douban_rate": 9.4,
+      "douban_rating_count": 0,
+      "short_comment": "八公的主人，也在天堂的门口等了它很久吧。",
+      "url": "https://movie.douban.com/subject/3011091/"
+    },
+    {
+      "douban_id": "2131459",
+      "title": "机器人总动员 WALL·E",
+      "year": 2008,
+      "director": "安德鲁·斯坦顿",
+      "summary": "清理废弃地球的机器人瓦力遇见探测机器人伊娃。一段跨星际的爱情，意外唤醒了人类重返家园的愿望。",
+      "genres": [
+        "科幻",
+        "动画",
+        "冒险"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934742160.jpg",
+      "region": "美国",
+      "duration": "98分钟",
+      "actors": [
+        "本·贝尔特",
+        "艾丽莎·奈特",
+        "杰夫·格尔林",
+        "佛莱德·威拉特",
+        "西格妮·韦弗",
+        "MacInTalk",
+        "约翰·拉森贝格",
+        "凯茜·纳基麦",
+        "泰迪·牛顿",
+        "鲍伯·伯根"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "这是一只安卓和苹果的故事么。。",
+      "url": "https://movie.douban.com/subject/2131459/"
+    },
+    {
+      "douban_id": "1291549",
+      "title": "放牛班的春天 Les choristes",
+      "year": 2004,
+      "director": "克里斯托夫·巴哈蒂",
+      "summary": "落魄音乐家马修到寄宿学校任教，用合唱团打开问题少年们封闭的心。音乐改变了孩子，也改变了他自己的命运。",
+      "genres": [
+        "剧情",
+        "音乐"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2884280708.jpg",
+      "region": "法国",
+      "duration": "97分钟",
+      "actors": [
+        "让-巴蒂斯特·莫尼耶",
+        "热拉尔·朱尼奥",
+        "弗朗索瓦·贝莱昂",
+        "凯德·麦拉德",
+        "让-保罗·博奈雷",
+        "雅克·贝汉",
+        "玛丽·布奈尔",
+        "马克桑斯·贝汉",
+        "格雷戈里·加迪诺尔",
+        "托马斯·布伦门塔尔"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "纸飞机+挥动的小手——那一刻，什么都值了",
+      "url": "https://movie.douban.com/subject/1291549/"
+    },
+    {
+      "douban_id": "1307914",
+      "title": "无间道 無間道",
+      "year": 2002,
+      "director": "刘伟强 / 麦兆辉",
+      "summary": "警方卧底与黑帮内鬼身份交错，两人在长期伪装中互相追查。当真相逐渐浮出水面，他们最终在天台迎来宿命对决。",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "惊悚"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2597979873.jpg",
+      "region": "中国香港",
+      "duration": "101分钟",
+      "actors": [
+        "刘德华",
+        "梁朝伟",
+        "黄秋生",
+        "曾志伟",
+        "陈慧琳",
+        "郑秀文",
+        "陈冠希",
+        "余文乐",
+        "萧亚轩",
+        "林家栋"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "牛就牛在，他让所有演员都达到了巅峰",
+      "url": "https://movie.douban.com/subject/1307914/"
+    },
+    {
+      "douban_id": "1291561",
+      "title": "千与千寻 千と千尋の神隠し",
+      "year": 2001,
+      "director": "宫崎骏",
+      "summary": "少女千寻误入神灵世界，父母被变成猪。她在汤屋打工谋生，在一次次考验中找回勇气、名字与回家的路。",
+      "genres": [
+        "剧情",
+        "动画",
+        "奇幻"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2557573348.jpg",
+      "region": "日本",
+      "duration": "125分钟",
+      "actors": [
+        "柊瑠美",
+        "入野自由",
+        "夏木真理",
+        "菅原文太",
+        "中村彰男",
+        "玉井夕海",
+        "神木隆之介",
+        "内藤刚志",
+        "泽口靖子",
+        "我修院达也"
+      ],
+      "douban_rate": 9.4,
+      "douban_rating_count": 0,
+      "short_comment": "不努力工作会变成猪",
+      "url": "https://movie.douban.com/subject/1291561/"
+    },
+    {
+      "douban_id": "1292001",
+      "title": "海上钢琴师 La leggenda del pianista sull'oceano",
+      "year": 1998,
+      "director": "朱塞佩·托纳多雷",
+      "summary": "天才钢琴师“1900”一生未曾离开远洋客轮。他用琴声记录海上见闻与旅人故事，最终选择与船共存亡。",
+      "genres": [
+        "剧情",
+        "音乐"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2914698334.jpg",
+      "region": "意大利",
+      "duration": "120分钟(国际版)",
+      "actors": [
+        "蒂姆·罗斯",
+        "普路特·泰勒·文斯",
+        "比尔·努恩",
+        "克兰伦斯·威廉姆斯三世",
+        "梅兰尼·蒂埃里",
+        "皮特·沃恩",
+        "尼尔·奥布赖恩",
+        "阿尔贝托·巴斯克斯",
+        "加布里埃莱·拉维亚",
+        "科里·巴克"
+      ],
+      "douban_rate": 9.3,
+      "douban_rating_count": 0,
+      "short_comment": "某一天我突然明白，他不能离开的不是那艘船，而是那片养育他的精神家园",
+      "url": "https://movie.douban.com/subject/1292001/"
+    },
+    {
+      "douban_id": "1292064",
+      "title": "楚门的世界 The Truman Show",
+      "year": 1998,
+      "director": "彼得·威尔",
+      "summary": "楚门从出生起就生活在一个巨大的真人秀片场，身边的一切都是被安排好的。当他察觉世界不对劲，开始寻找真实与自由。",
+      "genres": [
+        "剧情",
+        "科幻"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p479682972.jpg",
+      "region": "美国",
+      "duration": "103分钟",
+      "actors": [
+        "金·凯瑞",
+        "劳拉·琳妮",
+        "艾德·哈里斯",
+        "诺亚·艾默里奇",
+        "娜塔莎·麦克艾霍恩",
+        "保罗·吉亚玛提",
+        "彼得·克劳斯",
+        "霍兰德·泰勒",
+        "菲利普·贝克·霍尔",
+        "哈里·谢尔"
+      ],
+      "douban_rate": 9.4,
+      "douban_rating_count": 0,
+      "short_comment": "“如果再也不能见到你，祝你早安，午安和晚安。”",
+      "url": "https://movie.douban.com/subject/1292064/"
+    },
+    {
+      "douban_id": "1292063",
+      "title": "美丽人生 La vita è bella",
+      "year": 1997,
+      "director": "罗伯托·贝尼尼",
+      "summary": "二战期间，父亲圭多与儿子被关进集中营。他用游戏的方式保护孩子，让儿子在残酷环境中依然相信世界美好。",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情",
+        "战争"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2578474613.jpg",
+      "region": "意大利",
+      "duration": "116分钟(国际版)",
+      "actors": [
+        "罗伯托·贝尼尼",
+        "尼可莱塔·布拉斯基",
+        "乔治·坎塔里尼",
+        "朱斯蒂诺·杜拉诺",
+        "赛尔乔·比尼·布斯特里克",
+        "玛丽萨·帕雷德斯",
+        "霍斯特·布赫霍尔茨",
+        "利迪娅·阿方西",
+        "朱利亚娜·洛约迪切",
+        "亚美利哥·丰塔尼"
+      ],
+      "douban_rate": 9.5,
+      "douban_rating_count": 0,
+      "short_comment": "我以为如此智慧的一个人，在那几声枪响过后，必定是会走出来，继续对他的公主说早安的...",
+      "url": "https://movie.douban.com/subject/1292063/"
+    },
+    {
+      "douban_id": "1292722",
+      "title": "泰坦尼克号 Titanic",
+      "year": 1997,
+      "director": "詹姆斯·卡梅隆",
+      "summary": "1912 年，穷画家杰克与贵族少女露丝在泰坦尼克号上相遇相爱。巨轮撞上冰山后，两人在生死关头作出各自的选择。",
+      "genres": [
+        "剧情",
+        "爱情",
+        "灾难"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p457760035.jpg",
+      "region": "美国",
+      "duration": "194分钟",
+      "actors": [
+        "莱昂纳多·迪卡普里奥",
+        "凯特·温斯莱特",
+        "比利·赞恩",
+        "凯西·贝茨",
+        "弗兰西丝·费舍",
+        "格劳瑞亚·斯图尔特",
+        "比尔·帕克斯顿",
+        "伯纳德·希尔",
+        "大卫·沃纳",
+        "维克多·加博"
+      ],
+      "douban_rate": 9.5,
+      "douban_rating_count": 0,
+      "short_comment": "那对对死无所畏惧的老夫妇，那个不为外界干扰的乐队，那个为生而做一次假父亲的男人，那个为爱人吹响口哨的女人。都是为了一种心灵上的执着。",
+      "url": "https://movie.douban.com/subject/1292722/"
+    },
+    {
+      "douban_id": "1292720",
+      "title": "阿甘正传 Forrest Gump",
+      "year": 1994,
+      "director": "罗伯特·泽米吉斯",
+      "summary": "智商不高却心地纯良的阿甘，用一生的奔跑穿过美国几十年的历史。他始终惦记着青梅竹马的珍妮，也在不经意间见证了许多时代瞬间。",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p510876253.jpg",
+      "region": "美国",
+      "duration": "142分钟",
+      "actors": [
+        "汤姆·汉克斯",
+        "罗宾·怀特",
+        "加里·辛尼斯",
+        "麦凯尔泰·威廉逊",
+        "莎莉·菲尔德",
+        "海利·乔·奥斯蒙",
+        "迈克尔·康纳·亨弗里斯",
+        "哈罗德·G·赫瑟姆",
+        "山姆·安德森",
+        "伊俄涅·M·特雷奇"
+      ],
+      "douban_rate": 9.5,
+      "douban_rating_count": 0,
+      "short_comment": "羡慕珍妮，不管她多么叛逆、落魄、堕落，永远有阿甘在等她回来",
+      "url": "https://movie.douban.com/subject/1292720/"
+    },
+    {
+      "douban_id": "1295644",
+      "title": "这个杀手不太冷 Léon",
+      "year": 1994,
+      "director": "吕克·贝松",
+      "summary": "孤独的职业杀手里昂收留了全家被杀的少女玛蒂尔达。两个被世界遗弃的人在日常相处中建立起相依为命的情感，也迎来了危险的复仇。",
+      "genres": [
+        "剧情",
+        "动作",
+        "犯罪"
+      ],
+      "cover_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2913554676.jpg",
+      "region": "法国",
+      "duration": "133分钟(中国大陆)",
+      "actors": [
+        "让·雷诺",
+        "娜塔莉·波特曼",
+        "加里·奥德曼",
+        "丹尼·爱罗",
+        "彼得·阿佩尔",
+        "迈克尔·巴达鲁科",
+        "艾伦·格里尼",
+        "伊丽莎白·瑞根",
+        "卡尔·马图斯维奇",
+        "弗兰克·赛格"
+      ],
+      "douban_rate": 9.4,
+      "douban_rating_count": 0,
+      "short_comment": "萝莉有颗御姐心，正太有个大叔身——邪恶又天真、残酷又温柔，多完美~",
+      "url": "https://movie.douban.com/subject/1295644/"
+    },
+    {
+      "douban_id": "1292052",
+      "title": "肖申克的救赎 The Shawshank Redemption",
+      "year": 1994,
+      "director": "弗兰克·德拉邦特",
+      "summary": "银行家安迪蒙冤入狱，在肖申克监狱中与瑞德结下友谊。他用二十年时间守住希望、经营图书馆，并最终完成一场精心策划的越狱。",
+      "genres": [
+        "犯罪",
+        "剧情"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936346968.jpg",
+      "region": "美国",
+      "duration": "142分钟",
+      "actors": [
+        "蒂姆·罗宾斯",
+        "摩根·弗里曼",
+        "鲍勃·冈顿",
+        "威廉·赛德勒",
+        "克兰西·布朗",
+        "吉尔·贝罗斯",
+        "马克·罗斯顿",
+        "詹姆斯·惠特摩",
+        "杰弗里·德曼",
+        "拉里·布兰登伯格"
+      ],
+      "douban_rate": 9.7,
+      "douban_rating_count": 0,
+      "short_comment": "恐惧让你沦为囚犯，希望让你重获自由。——《肖申克的救赎》",
+      "url": "https://movie.douban.com/subject/1292052/"
+    },
+    {
+      "douban_id": "1291546",
+      "title": "霸王别姬",
+      "year": 1993,
+      "director": "陈凯歌",
+      "summary": "程蝶衣与段小楼自幼在戏班学艺，一出《霸王别姬》唱尽半世纪悲欢。时代变迁、情感纠葛与舞台人生交织，最终将两人推向不同的命运。",
+      "genres": [
+        "剧情",
+        "爱情",
+        "同性"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911205318.jpg",
+      "region": "中国大陆",
+      "duration": "171分钟",
+      "actors": [
+        "张国荣",
+        "张丰毅",
+        "巩俐",
+        "葛优",
+        "英达",
+        "蒋雯丽",
+        "吴大维",
+        "吕齐",
+        "雷汉",
+        "尹治"
+      ],
+      "douban_rate": 9.6,
+      "douban_rating_count": 0,
+      "short_comment": "陈凯歌可以靠它吃两辈子饭了，现在看来江郎才尽也情有可原",
+      "url": "https://movie.douban.com/subject/1291546/"
+    },
+    {
+      "douban_id": "1295124",
+      "title": "辛德勒的名单 Schindler's List",
+      "year": 1993,
+      "director": "史蒂文·斯皮尔伯格",
+      "summary": "德国商人辛德勒在二战中目睹犹太人遭受迫害，倾尽家产以工厂名单为掩护，拯救了上千名犹太人的生命。",
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p492406163.jpg",
+      "region": "美国",
+      "duration": "195分钟",
+      "actors": [
+        "连姆·尼森",
+        "本·金斯利",
+        "拉尔夫·费因斯",
+        "卡罗琳·古多尔",
+        "乔纳森·萨加尔",
+        "艾伯丝·戴维兹",
+        "马尔戈萨·格贝尔",
+        "马克·伊瓦涅",
+        "碧翠斯·马科拉",
+        "安德烈·瑟韦林"
+      ],
+      "douban_rate": 9.5,
+      "douban_rating_count": 0,
+      "short_comment": "有钱才能保护喜欢的人",
+      "url": "https://movie.douban.com/subject/1295124/"
+    },
+    {
+      "douban_id": "1296141",
+      "title": "控方证人 Witness for the Prosecution",
+      "year": 1957,
+      "director": "比利·怀尔德",
+      "summary": "伦敦律师为一名谋杀嫌疑人辩护，庭审中证人证词不断反转。真相被精心隐藏，直到最后一刻才揭晓。",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "悬疑",
+        "惊悚"
+      ],
+      "cover_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2927451337.jpg",
+      "region": "美国",
+      "duration": "116分钟",
+      "actors": [
+        "泰隆·鲍华",
+        "玛琳·黛德丽",
+        "查尔斯·劳顿",
+        "埃尔莎·兰彻斯特",
+        "约翰·威廉姆斯",
+        "亨利·丹尼尔",
+        "伊安·沃尔夫",
+        "托林·撒切尔",
+        "诺玛·威登",
+        "尤娜·奥康纳"
+      ],
+      "douban_rate": 9.6,
+      "douban_rating_count": 0,
+      "short_comment": "男人贪心，女人贪爱",
+      "url": "https://movie.douban.com/subject/1296141/"
+    }
+  ]
+}
